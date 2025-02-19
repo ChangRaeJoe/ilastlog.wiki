@@ -19,7 +19,7 @@ ilastlog [options] [argText]
 
 ### API
 
-    const { ilastlog } = require("./ilastlogAPI");
+    const { ilastlog } = require("ilastlog");
     const sampleTexts = ["text1", "text2"]
     ilastlog(sampleTexts);
 
