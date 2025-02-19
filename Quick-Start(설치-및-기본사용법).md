@@ -15,7 +15,7 @@ ilastlog [options] [argText]
 ### CLI (using Node)
 
     $ ilastlog -h
-    $ cat /var/log/auth.log | ilastlog
+    $ cat /var/log/auth.log | ilastlog 
 
 ### API
 
