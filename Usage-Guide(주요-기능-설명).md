@@ -24,10 +24,14 @@ $ cat /var/log/auth.log | ilastlog
 ### CommonJS
 ```
 const { ilastlog } = require("ilastlog");
-ilastlog(["text1", "text2"])
+const textArr = ['text', 'text']
+const option = {delimiter:',', hint:''}
+ilastlog(textArr, option)
 ```
 ### ES Modules
 ```
 import {ilastlog} from 'ilastlog'
+const textArr = ['text', 'text']
+const option = { hint:''}
 ilastlog(["text1", "text2"])
 ```
