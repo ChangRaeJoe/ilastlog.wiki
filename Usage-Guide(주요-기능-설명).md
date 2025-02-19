@@ -33,5 +33,5 @@ ilastlog(textArr, option)
 import {ilastlog} from 'ilastlog'
 const textArr = ['text', 'text']
 const option = { hint:''}
-ilastlog(["text1", "text2"])
+ilastlog(["text1", "text2"], option)
 ```
